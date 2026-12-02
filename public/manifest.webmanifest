@@ -1,0 +1,17 @@
+{
+  "name": "Devine Dishes — Skip the Queue",
+  "short_name": "Devine Dishes",
+  "description": "Good Food... Good Mood... Taste the Difference! Mobile food trailer digital ordering & live location hub in Kimberley.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
